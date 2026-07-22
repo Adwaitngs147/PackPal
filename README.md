@@ -1,16 +1,33 @@
-# React + Vite
+🌴 PackPal
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple packing list app to keep track of what you need for your trip — add items, set quantities, check them off as you pack, and see your progress at a glance.
+<img width="1918" height="982" alt="image" src="https://github.com/user-attachments/assets/3243da6c-0fe5-40b4-b38f-70b44c800f25" />
 
-Currently, two official plugins are available:
+Features
+Add items with a name and quantity
+Check items off as you pack them (with a strikethrough to mark them done)
+Delete items you no longer need
+Live stats showing how many items you've packed out of your total
+Tech Stack
+React — UI library
+Vite — build tool and dev server
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+Getting Started
+Prerequisites
+Node.js (v18 or higher recommended)
+npm (comes bundled with Node.js)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the Oxlint configuration
+Installation
+Clone the repository
+bash
+   git clone https://github.com/<your-username>/packpal.git
+   cd packpal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Install dependencies
+bash
+   npm install
+
+
+
